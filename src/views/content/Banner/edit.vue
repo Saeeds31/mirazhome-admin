@@ -107,7 +107,7 @@ const form = reactive({
 let loading = ref(false);
 let positions = [
   { id: 'after_products', label: "بعد از محصولات" },
-  { id: 'before_about', label: "قبل از درباره سیسمونی جاوید" },
+  { id: 'before_about', label: "قبل از درباره میراز هوم" },
 ];
 let oldImage = ref([])
 let oldImage1 = ref([])

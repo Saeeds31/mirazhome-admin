@@ -6,10 +6,10 @@
             <div class="toolbar-content">
                 <div class="toolbar-brand">
                     <div class="brand-mark overflow-hidden">
-                        <img src="@/assets/images/logo.png" width="72" alt="">
+                        <img src="@/assets/images/logo.jpg" width="72" alt="">
                     </div>
                     <div>
-                        <strong>سیسمونی جاوید</strong>
+                        <strong>میراز هوم</strong>
                         <span>مرکز مدیریت سفارشات</span>
                     </div>
                 </div>
@@ -75,7 +75,7 @@
                             <div class="box box-store">
                                 <div class="store-header">
                                     <div class="store-title">
-                                        <strong>فروشگاه سیسمونی جاوید</strong>
+                                        <strong>فروشگاه میراز هوم</strong>
                                     </div>
                                     <div class="store-date">
                                         <span>تاریخ چاپ:</span>
@@ -86,7 +86,7 @@
                                 <div class="store-row">
                                     <div class="store-cell">
                                         <span class="cell-label">عنوان وبسایت:</span>
-                                        <strong class="cell-value">sismonijavid.ir</strong>
+                                        <strong class="cell-value">mirazhome.ir</strong>
                                     </div>
                                     <div class="store-cell">
                                         <span class="cell-label">شناسه سفارش:</span>
@@ -97,7 +97,7 @@
                                 <div class="store-row">
                                     <div class="store-cell">
                                         <span class="cell-label">تلفن:</span>
-                                        <strong class="cell-value">09022072235</strong>
+                                        <strong class="cell-value">09210793211</strong>
                                     </div>
                                     <div class="store-cell">
                                         <span class="cell-label">شیوه ارسال:</span>
@@ -113,7 +113,7 @@
                                     <div class="store-cell full-width">
                                         <span class="cell-label">آدرس:</span>
                                         <strong class="cell-value">
-                                            گلستان - گرگان - خیابان سرخواجه - مجتمع آفتاب 3 - طبقه همکف
+                                            گلستان - گرگان - خیابان رسالت - پاساژ رسالت
                                         </strong>
                                     </div>
                                 </div>
@@ -281,7 +281,7 @@
                                 <div class="label-top">
                                     <div class="label-brand">
                                         <div class="mini-logo overflow-hidden">
-                                            <img src="@/assets/images/logo.png" width="72" alt="">
+                                            <img src="@/assets/images/logo.jpg" width="72" alt="">
                                         </div>
                                         <div>
                                             <strong>اطلاعات فرستنده:</strong>

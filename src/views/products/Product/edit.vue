@@ -692,7 +692,7 @@ function imagesLoaded(files) {
   form.value.images = files.map((f) => f.file)
 }
 function imageDeleted(fileRecord, removeFn) {
-  let adddress = 'https://api.sismonijavid.ir/storage_public/'
+  let adddress = 'https://api.mirazhome.ir/storage_public/'
   let finded = product.value.images.find((img) => adddress + img.path == fileRecord.urlValue)
   // اگه عکس از تصاویر قدیمی (دارای id) بود، برای حذف سمت سرور علامت بزن
   if (finded) {

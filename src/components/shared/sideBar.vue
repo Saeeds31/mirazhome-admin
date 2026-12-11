@@ -8,8 +8,8 @@
     <!-- Sidebar -->
     <div class="sidebar d-flex flex-column" :class="{ 'sidebar-open': mobileOpen }">
       <!-- Logo -->
-      <router-link to="/dashboard" class="p-3 d-flex justify-content-center border-bottom logo-wrapper">
-        <img src="../../assets/images/logo.png" alt="Logo" class="img-fluid" />
+      <router-link to="/dashboard" class="d-flex justify-content-center border-bottom logo-wrapper">
+        <img src="../../assets/images/logo.jpg" alt="Logo" class="img-fluid" />
       </router-link>
 
       <div class="menu-items-wrapper">
@@ -507,12 +507,13 @@ onBeforeUnmount(() => window.removeEventListener("resize", updateWidth));
 /* لوگو */
 .logo-wrapper {
   border-bottom: 1px solid #2d3348 !important;
-  padding: 1.25rem !important;
   background: #1a1f2e;
 }
 
 .logo-wrapper img {
-  max-height: 40px;
+  max-height: 80px;
+  width:180px;
+  object-fit:cover;
 }
 
 /* محتوای منوها */

@@ -17,10 +17,10 @@ import "vue3-toastify/dist/index.css";
 import VueFileAgent from "@boindil/vue-file-agent-next";
 import Vue3PersianDatetimePicker from "vue3-persian-datetime-picker";
 import "@boindil/vue-file-agent-next/dist/vue-file-agent-next.css";
-// api.sismonijavid.ir
+// api.mirazhome.ir
 // 127.0.0.1:8000
-axios.defaults.baseURL = "https://api.sismonijavid.ir/api/v1/admin";
-window.baseImageAddress = "https://api.sismonijavid.ir/storage_public/";
+axios.defaults.baseURL = "https://api.mirazhome.ir/api/v1/admin";
+window.baseImageAddress = "https://api.mirazhome.ir/storage_public/";
 axios.interceptors.response.use(
   (response) => response,
   (error) => {

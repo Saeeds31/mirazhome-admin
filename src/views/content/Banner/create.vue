@@ -106,7 +106,7 @@ const form = reactive({
 })
 let positions = [
   { id: 'after_products', label: "بعد از محصولات" },
-  { id: 'before_about', label: "قبل از درباره سیسمونی جاوید" },
+  { id: 'before_about', label: "قبل از درباره میراز هوم" },
 ];
 let loading = ref(false);
 function imageLoaded(files) {

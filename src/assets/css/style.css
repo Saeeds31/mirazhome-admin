@@ -133,46 +133,47 @@ input.multiselect__input {
   background-color: rgba(var(--bs-light-rgb), var(--bs-bg-opacity)) !important;
   padding: 1rem !important;
 }
-/* sismoni theme */
+/* mirazhome theme */
 /* =========================================================
-   تم پودری/صورتی - Javid Baby Admin Theme (High Contrast)
+   تم سرمه‌ای - Javid Baby Admin Theme (High Contrast)
+   رنگ اصلی: #060129
    ========================================================= */
 
 :root {
-  /* صورتی‌های اصلی */
-  --jb-pink-50: #fff0f5;
-  --jb-pink-100: #ffe0eb;
-  --jb-pink-200: #ffc2d6;
-  --jb-pink-300: #ff9db8;
-  --jb-pink-400: #ff7aa0;
-  --jb-pink-500: #ff4d80;
-  --jb-pink-600: #ec2f66;
-  --jb-pink-700: #c91f52;
-  --jb-pink-800: #9d1842;
-  --jb-pink-900: #6e0f2e;
+  /* آبی‌های سرمه‌ای اصلی */
+  --jb-navy-50: #eef0f8;
+  --jb-navy-100: #d9dcee;
+  --jb-navy-200: #b3b9dd;
+  --jb-navy-300: #8c96cc;
+  --jb-navy-400: #5a66a8;
+  --jb-navy-500: #2a3480;
+  --jb-navy-600: #141c63;
+  --jb-navy-700: #0b1145;
+  --jb-navy-800: #060129;   /* رنگ اصلی */
+  --jb-navy-900: #04001c;
 
-  /* فوشیا و بنفش مکمل */
-  --jb-fuchsia: #d63384;
-  --jb-purple: #8b2f6b;
-  --jb-plum: #5c2a42;
+  /* رنگ مکمل برای گرادیانت و اکشن‌ها */
+  --jb-accent: #3a4fd8;
+  --jb-accent-2: #1a1470;
+  --jb-accent-soft: #5a6ef0;
 
-  /* سایدبار تیره */
-  --jb-side-bg-1: #2d1420;
-  --jb-side-bg-2: #4a1f35;
-  --jb-side-bg-3: #3d1a2b;
-  --jb-side-active-1: #ff4d80;
-  --jb-side-active-2: #d63384;
-  --jb-side-text: #ffe4ee;
-  --jb-side-text-soft: #d9a8bd;
+  /* سایدبار تیره (سرمه‌ای) */
+  --jb-side-bg-1: #060129;
+  --jb-side-bg-2: #0b1145;
+  --jb-side-bg-3: #08022e;
+  --jb-side-active-1: #3a4fd8;
+  --jb-side-active-2: #1a1470;
+  --jb-side-text: #ffffff;         /* متن منو سفید */
+  --jb-side-text-soft: #c7cdf0;
 
   /* متن‌ها */
-  --jb-text: #4a1428;
-  --jb-text-soft: #7a3a52;
-  --jb-text-muted: #a86e85;
+  --jb-text: #0b1145;
+  --jb-text-soft: #2a3480;
+  --jb-text-muted: #5a66a8;
 
   /* پس‌زمینه */
-  --jb-bg: #fff5f8;
-  --jb-border: #ffb8cf;
+  --jb-bg: #f4f5fb;
+  --jb-border: #b3b9dd;
   --jb-white: #ffffff;
 }
 
@@ -180,127 +181,79 @@ input.multiselect__input {
    پایه
    ========================================================= */
 body {
-  background: linear-gradient(
-    135deg,
-    #fff0f5 0%,
-    #ffe0eb 50%,
-    #ffd0e0 100%
-  ) !important;
+  background: linear-gradient(135deg, #eef0f8 0%, #d9dcee 50%, #c7cdf0 100%) !important;
   background-attachment: fixed !important;
   font-family: "Vazirmatn", sans-serif;
   color: var(--jb-text);
 }
 
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-::-webkit-scrollbar-track {
-  background: var(--jb-pink-100);
-}
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--jb-navy-100); }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, var(--jb-pink-400), var(--jb-fuchsia));
+  background: linear-gradient(135deg, var(--jb-navy-400), var(--jb-navy-800));
   border-radius: 8px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, var(--jb-pink-500), var(--jb-pink-700));
+  background: linear-gradient(135deg, var(--jb-navy-600), var(--jb-navy-900));
 }
 
 /* =========================================================
    کارت‌ها
    ========================================================= */
-.card,
-.b-card {
-  background: rgba(255, 255, 255, 0.92) !important;
+.card, .b-card {
+  background: rgba(255, 255, 255, 0.94) !important;
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 2px solid var(--jb-pink-200) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 22px !important;
   box-shadow:
-    0 20px 45px rgba(214, 51, 132, 0.15),
-    0 8px 20px rgba(255, 122, 160, 0.2),
+    0 20px 45px rgba(6, 1, 41, 0.12),
+    0 8px 20px rgba(26, 20, 112, 0.15),
     inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
   overflow: hidden;
 }
-
 .card-header {
-  background: linear-gradient(135deg, #ffe0eb, #ffc2d6) !important;
-  border-bottom: 2px dashed var(--jb-pink-400) !important;
+  background: linear-gradient(135deg, #eef0f8, #d9dcee) !important;
+  border-bottom: 2px dashed var(--jb-navy-400) !important;
   padding: 16px 20px !important;
 }
-
-.card-body {
-  background: transparent !important;
-}
+.card-body { background: transparent !important; }
 
 /* =========================================================
    تیترها
    ========================================================= */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  color: var(--jb-pink-800);
-  font-weight: 800;
-}
-
+h1, h2, h3, h4, h5, h6 { color: var(--jb-navy-800); font-weight: 800; }
 .page-title {
-  color: var(--jb-pink-800) !important;
+  color: var(--jb-navy-800) !important;
   font-weight: 900 !important;
-  text-shadow: 0 2px 4px rgba(255, 122, 160, 0.3);
+  text-shadow: 0 2px 4px rgba(58, 79, 216, 0.25);
 }
-.page-title i {
-  color: var(--jb-fuchsia);
-}
+.page-title i { color: var(--jb-accent); }
 
 /* =========================================================
    دکمه‌ها
    ========================================================= */
-.btn {
-  border-radius: 12px !important;
-  font-weight: 700 !important;
-  transition: all 0.25s ease !important;
-  border: none !important;
-}
+.btn { border-radius: 12px !important; font-weight: 700 !important; transition: all 0.25s ease !important; border: none !important; }
 
 .btn-primary {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
-  box-shadow: 0 6px 18px rgba(214, 51, 132, 0.4) !important;
+  box-shadow: 0 6px 18px rgba(6, 1, 41, 0.4) !important;
 }
 .btn-primary:hover {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-600),
-    var(--jb-pink-800)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-900), var(--jb-accent-2)) !important;
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(214, 51, 132, 0.55) !important;
+  box-shadow: 0 10px 25px rgba(6, 1, 41, 0.55) !important;
 }
 
 .btn-success {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-400),
-    var(--jb-pink-600)
-  ) !important;
+  background: linear-gradient(135deg, #3a4fd8, #0b1145) !important;
   color: #fff !important;
-  box-shadow: 0 6px 18px rgba(255, 77, 128, 0.4) !important;
+  box-shadow: 0 6px 18px rgba(58, 79, 216, 0.4) !important;
 }
 .btn-success:hover {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, #2a3480, #060129) !important;
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(214, 51, 132, 0.55) !important;
 }
 
 .btn-warning {
@@ -322,61 +275,48 @@ h6 {
 .btn-danger:hover {
   background: linear-gradient(135deg, #ec2f66, #9d1842) !important;
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(201, 24, 74, 0.55) !important;
 }
 
 .btn-info {
-  background: linear-gradient(135deg, #b8a4ff, #8b6cff) !important;
+  background: linear-gradient(135deg, #b8a4ff, #5a6ef0) !important;
   color: #fff !important;
-  box-shadow: 0 6px 18px rgba(139, 108, 255, 0.4) !important;
+  box-shadow: 0 6px 18px rgba(90, 110, 240, 0.4) !important;
 }
 .btn-info:hover {
-  background: linear-gradient(135deg, #9d8aff, #6b4aff) !important;
+  background: linear-gradient(135deg, #9d8aff, #3a4fd8) !important;
   transform: translateY(-2px);
 }
 
 .btn-outline-primary {
   background: rgba(255, 255, 255, 0.9) !important;
-  color: var(--jb-fuchsia) !important;
-  border: 2px solid var(--jb-pink-400) !important;
-  box-shadow: 0 4px 12px rgba(255, 122, 160, 0.3) !important;
+  color: var(--jb-navy-800) !important;
+  border: 2px solid var(--jb-navy-400) !important;
+  box-shadow: 0 4px 12px rgba(6, 1, 41, 0.18) !important;
 }
 .btn-outline-primary:hover {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
   border-color: transparent !important;
 }
 
 .btn-outline-secondary {
   background: rgba(255, 255, 255, 0.9) !important;
-  color: var(--jb-purple) !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  color: var(--jb-navy-700) !important;
+  border: 2px solid var(--jb-navy-200) !important;
 }
 .btn-outline-secondary:hover {
-  background: var(--jb-pink-200) !important;
-  color: var(--jb-pink-900) !important;
+  background: var(--jb-navy-200) !important;
+  color: var(--jb-navy-900) !important;
 }
 
-.btn-sm {
-  padding: 6px 12px !important;
-  font-size: 0.8rem !important;
-  border-radius: 10px !important;
-}
+.btn-sm { padding: 6px 12px !important; font-size: 0.8rem !important; border-radius: 10px !important; }
 
 /* =========================================================
    فرم‌ها
    ========================================================= */
-.form-control,
-.form-select,
-.b-form-input,
-.b-form-textarea,
-.b-form-select {
+.form-control, .form-select, .b-form-input, .b-form-textarea, .b-form-select {
   background: #ffffff !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 12px !important;
   padding: 10px 14px !important;
   color: var(--jb-text) !important;
@@ -384,35 +324,20 @@ h6 {
   font-family: "Vazirmatn", sans-serif;
   font-weight: 600;
 }
-
-.form-control:focus,
-.form-select:focus,
-.b-form-input:focus,
-.b-form-textarea:focus,
-.b-form-select:focus {
+.form-control:focus, .form-select:focus, .b-form-input:focus, .b-form-textarea:focus, .b-form-select:focus {
   background: #fff !important;
-  border-color: var(--jb-fuchsia) !important;
-  box-shadow: 0 0 0 4px rgba(214, 51, 132, 0.2) !important;
+  border-color: var(--jb-navy-800) !important;
+  box-shadow: 0 0 0 4px rgba(6, 1, 41, 0.2) !important;
   color: var(--jb-text) !important;
 }
-
-.form-control::placeholder,
-.b-form-input::placeholder,
-.b-form-textarea::placeholder {
-  color: var(--jb-text-muted) !important;
-}
-
-.form-label,
-.b-form-group label {
-  color: var(--jb-pink-800) !important;
+.form-control::placeholder, .b-form-input::placeholder, .b-form-textarea::placeholder { color: var(--jb-text-muted) !important; }
+.form-label, .b-form-group label {
+  color: var(--jb-navy-800) !important;
   font-weight: 800 !important;
   font-size: 0.92rem;
   margin-bottom: 6px;
 }
-
-.form-group {
-  margin-bottom: 1.1rem;
-}
+.form-group { margin-bottom: 1.1rem; }
 
 /* =========================================================
    جدول
@@ -420,140 +345,72 @@ h6 {
 .table {
   --bs-table-bg: transparent;
   color: var(--jb-text);
-  border-color: var(--jb-pink-200) !important;
+  border-color: var(--jb-navy-200) !important;
 }
-
 .table thead th {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-400),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
   font-weight: 800 !important;
-  border-color: var(--jb-fuchsia) !important;
+  border-color: var(--jb-navy-900) !important;
   white-space: nowrap;
   font-size: 0.88rem;
   padding: 12px 10px !important;
 }
-
 .table tbody td {
   background: rgba(255, 255, 255, 0.85) !important;
-  border-color: var(--jb-pink-200) !important;
+  border-color: var(--jb-navy-200) !important;
   vertical-align: middle;
   font-size: 0.88rem;
   padding: 12px 10px !important;
   color: var(--jb-text);
   font-weight: 600;
 }
-
-.table tbody tr {
-  transition: background 0.2s ease;
-}
-
-.table tbody tr:hover td {
-  background: var(--jb-pink-100) !important;
-}
-
-.table-striped > tbody > tr:nth-of-type(odd) > td {
-  background: rgba(255, 224, 235, 0.7) !important;
-}
-
-.table-bordered {
-  border-color: var(--jb-pink-200) !important;
-}
+.table tbody tr { transition: background 0.2s ease; }
+.table tbody tr:hover td { background: var(--jb-navy-100) !important; }
+.table-striped > tbody > tr:nth-of-type(odd) > td { background: rgba(217, 220, 238, 0.7) !important; }
+.table-bordered { border-color: var(--jb-navy-200) !important; }
 
 /* =========================================================
    بج‌ها
    ========================================================= */
-.badge {
-  border-radius: 20px !important;
-  padding: 5px 12px !important;
-  font-weight: 800 !important;
-  font-size: 0.75rem !important;
-}
-
-.badge.bg-success {
-  background: linear-gradient(135deg, #4ade80, #16a34a) !important;
-  color: #fff !important;
-}
-
-.badge.bg-secondary {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-300),
-    var(--jb-pink-500)
-  ) !important;
-  color: #fff !important;
-}
-
-.badge.bg-danger {
-  background: linear-gradient(135deg, #ff4d6d, #c9184a) !important;
-  color: #fff !important;
-}
-
-.badge.bg-warning {
-  background: linear-gradient(135deg, #ffd88a, #ffb84d) !important;
-  color: #6e3a00 !important;
-}
-
-.badge.bg-primary {
-  background: linear-gradient(
-    135deg,
-    var(--jb-fuchsia),
-    var(--jb-pink-700)
-  ) !important;
-  color: #fff !important;
-}
+.badge { border-radius: 20px !important; padding: 5px 12px !important; font-weight: 800 !important; font-size: 0.75rem !important; }
+.badge.bg-success { background: linear-gradient(135deg, #4ade80, #16a34a) !important; color: #fff !important; }
+.badge.bg-secondary { background: linear-gradient(135deg, var(--jb-navy-400), var(--jb-navy-800)) !important; color: #fff !important; }
+.badge.bg-danger { background: linear-gradient(135deg, #ff4d6d, #c9184a) !important; color: #fff !important; }
+.badge.bg-warning { background: linear-gradient(135deg, #ffd88a, #ffb84d) !important; color: #6e3a00 !important; }
+.badge.bg-primary { background: linear-gradient(135deg, var(--jb-accent), var(--jb-navy-800)) !important; color: #fff !important; }
 
 /* =========================================================
    مودال / تب
    ========================================================= */
 .modal-content {
   background: #fff !important;
-  border: 2px solid var(--jb-pink-300) !important;
+  border: 2px solid var(--jb-navy-300) !important;
   border-radius: 24px !important;
-  box-shadow: 0 25px 60px rgba(214, 51, 132, 0.3) !important;
+  box-shadow: 0 25px 60px rgba(6, 1, 41, 0.3) !important;
   overflow: hidden;
 }
-
 .modal-header {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
-  border-bottom: 2px dashed var(--jb-pink-700) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
+  border-bottom: 2px dashed var(--jb-navy-900) !important;
   color: #fff !important;
 }
-.modal-header .modal-title,
-.modal-header h5 {
-  color: #fff !important;
-}
-
+.modal-header .modal-title, .modal-header h5 { color: #fff !important; }
 .modal-footer {
-  background: linear-gradient(135deg, #ffe0eb, #ffc2d6) !important;
-  border-top: 2px dashed var(--jb-pink-400) !important;
+  background: linear-gradient(135deg, #eef0f8, #d9dcee) !important;
+  border-top: 2px dashed var(--jb-navy-400) !important;
 }
-
 .nav-pills .nav-link {
   color: var(--jb-text-soft) !important;
   border-radius: 12px !important;
   font-weight: 700 !important;
   transition: all 0.25s ease !important;
 }
-.nav-pills .nav-link:hover {
-  background: var(--jb-pink-100) !important;
-  color: var(--jb-pink-800) !important;
-}
+.nav-pills .nav-link:hover { background: var(--jb-navy-100) !important; color: var(--jb-navy-800) !important; }
 .nav-pills .nav-link.active {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
-  box-shadow: 0 6px 18px rgba(214, 51, 132, 0.4) !important;
+  box-shadow: 0 6px 18px rgba(6, 1, 41, 0.4) !important;
 }
 
 /* =========================================================
@@ -561,36 +418,25 @@ h6 {
    ========================================================= */
 .vue-treeselect__control {
   background: #fff !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 12px !important;
   min-height: 42px;
   padding: 4px 8px;
 }
 .vue-treeselect__control--is-focused {
-  border-color: var(--jb-fuchsia) !important;
-  box-shadow: 0 0 0 4px rgba(214, 51, 132, 0.2) !important;
+  border-color: var(--jb-navy-800) !important;
+  box-shadow: 0 0 0 4px rgba(6, 1, 41, 0.2) !important;
 }
 .vue-treeselect__menu {
-  border: 2px solid var(--jb-pink-300) !important;
+  border: 2px solid var(--jb-navy-300) !important;
   border-radius: 14px !important;
-  box-shadow: 0 12px 30px rgba(214, 51, 132, 0.25) !important;
+  box-shadow: 0 12px 30px rgba(6, 1, 41, 0.25) !important;
   background: #fff !important;
 }
-.vue-treeselect__option--highlighted {
-  background: var(--jb-pink-100) !important;
-  color: var(--jb-pink-900) !important;
-}
-.vue-treeselect__option--selected {
-  background: var(--jb-pink-300) !important;
-  color: #fff !important;
-  font-weight: 700;
-}
+.vue-treeselect__option--highlighted { background: var(--jb-navy-100) !important; color: var(--jb-navy-900) !important; }
+.vue-treeselect__option--selected { background: var(--jb-navy-300) !important; color: #fff !important; font-weight: 700; }
 .vue-treeselect__multi-value-item {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
   border-radius: 8px !important;
 }
@@ -599,215 +445,94 @@ h6 {
    Pagination
    ========================================================= */
 .pagination .page-link {
-  color: var(--jb-fuchsia) !important;
+  color: var(--jb-navy-800) !important;
   background: #fff !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 10px !important;
   margin: 0 3px;
   font-weight: 800;
   transition: all 0.25s ease;
 }
 .pagination .page-link:hover {
-  background: var(--jb-pink-100) !important;
-  color: var(--jb-pink-800) !important;
+  background: var(--jb-navy-100) !important;
+  color: var(--jb-navy-900) !important;
   transform: translateY(-2px);
 }
 .pagination .page-item.active .page-link {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
   border-color: transparent !important;
-  box-shadow: 0 6px 18px rgba(214, 51, 132, 0.5) !important;
+  box-shadow: 0 6px 18px rgba(6, 1, 41, 0.5) !important;
 }
 
 /* =========================================================
-   ⭐ سایدبار - تیره با کنتراست بالا ⭐
+   ⭐ سایدبار - سرمه‌ای با متن سفید ⭐
    ========================================================= */
 .sidebar {
-  background: linear-gradient(
-    180deg,
-    var(--jb-side-bg-1) 0%,
-    var(--jb-side-bg-2) 50%,
-    var(--jb-side-bg-3) 100%
-  ) !important;
+  background: linear-gradient(180deg, var(--jb-side-bg-1) 0%, var(--jb-side-bg-2) 50%, var(--jb-side-bg-3) 100%) !important;
   color: var(--jb-side-text) !important;
-  border-left: 2px solid var(--jb-fuchsia);
-  box-shadow: -6px 0 30px rgba(45, 20, 32, 0.5) !important;
+  border-left: 2px solid var(--jb-accent);
+  box-shadow: -6px 0 30px rgba(6, 1, 41, 0.5) !important;
 }
-
-.sidebar::-webkit-scrollbar-track {
-  background: #3d1a2b;
-}
-.sidebar::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, var(--jb-fuchsia), var(--jb-pink-500));
-}
-.sidebar::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, var(--jb-pink-400), var(--jb-fuchsia));
-}
+.sidebar::-webkit-scrollbar-track { background: var(--jb-side-bg-1); }
+.sidebar::-webkit-scrollbar-thumb { background: linear-gradient(135deg, var(--jb-accent), var(--jb-navy-500)); }
+.sidebar::-webkit-scrollbar-thumb:hover { background: linear-gradient(135deg, var(--jb-navy-500), var(--jb-accent)); }
 
 .logo-wrapper {
-  background: rgba(0, 0, 0, 0.2) !important;
-  border-bottom: 2px dashed var(--jb-fuchsia) !important;
+  background: var(--jb-navy-800) !important;   /* پس‌زمینه لوگو = #060129 */
+  border-bottom: 2px dashed var(--jb-accent) !important;
 }
 
 /* آیتم منوی اصلی */
-.menu-item {
-  color: var(--jb-side-text) !important;
-  font-weight: 700 !important;
-  font-size: 0.9rem !important;
-}
-.menu-item i {
-  color: var(--jb-pink-300) !important;
-}
-.menu-item span {
-  color: var(--jb-side-text) !important;
-}
-
-.menu-item:hover {
-  background: rgba(255, 77, 128, 0.18) !important;
-  color: #fff !important;
-}
-.menu-item:hover i {
-  color: var(--jb-pink-400) !important;
-}
-.menu-item:hover span {
-  color: #fff !important;
-}
-
+.menu-item { color: #ffffff !important; font-weight: 700 !important; font-size: 0.9rem !important; }
+.menu-item i { color: #ffffff !important; }
+.menu-item span { color: #ffffff !important; }
+.menu-item:hover { background: rgba(58, 79, 216, 0.25) !important; color: #fff !important; }
+.menu-item:hover i, .menu-item:hover span { color: #fff !important; }
 .menu-item.active {
-  background: linear-gradient(
-    135deg,
-    var(--jb-side-active-1),
-    var(--jb-side-active-2)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-side-active-1), var(--jb-side-active-2)) !important;
   color: #fff !important;
-  box-shadow: 0 6px 20px rgba(214, 51, 132, 0.5) !important;
+  box-shadow: 0 6px 20px rgba(6, 1, 41, 0.5) !important;
 }
-.menu-item.active i {
-  color: #fff !important;
-}
-.menu-item.active span {
-  color: #fff !important;
-}
+.menu-item.active i, .menu-item.active span { color: #fff !important; }
 
-a.nav-link {
-  color: var(--jb-side-text) !important;
-  background: transparent !important;
-}
-a.nav-link i {
-  color: var(--jb-pink-300) !important;
-}
-a.nav-link span {
-  color: var(--jb-side-text) !important;
-}
-a.nav-link:hover i {
-  color: var(--jb-pink-400) !important;
-}
-a.nav-link:hover span {
-  color: #fff !important;
-}
+a.nav-link { color: #ffffff !important; background: transparent !important; }
+a.nav-link i, a.nav-link span { color: #ffffff !important; }
+a.nav-link:hover i, a.nav-link:hover span { color: #fff !important; }
 
 /* گروه منو (والد زیرمنو) */
-.menu-group-btn {
-  color: var(--jb-side-text) !important;
-  font-weight: 700 !important;
-  font-size: 0.9rem !important;
-}
-.menu-group-btn i {
-  color: var(--jb-pink-300) !important;
-}
-.menu-group-btn span {
-  color: var(--jb-side-text) !important;
-}
-
-.menu-group-btn:hover {
-  background: rgba(255, 77, 128, 0.18) !important;
-  color: #fff !important;
-}
-.menu-group-btn:hover i {
-  color: var(--jb-pink-400) !important;
-}
-.menu-group-btn:hover span {
-  color: #fff !important;
-}
-
+.menu-group-btn { color: #ffffff !important; font-weight: 700 !important; font-size: 0.9rem !important; }
+.menu-group-btn i, .menu-group-btn span { color: #ffffff !important; }
+.menu-group-btn:hover { background: rgba(58, 79, 216, 0.25) !important; color: #fff !important; }
+.menu-group-btn:hover i, .menu-group-btn:hover span { color: #fff !important; }
 .menu-group-btn.has-active-child {
-  background: rgba(214, 51, 132, 0.28) !important;
-  color: var(--jb-pink-300) !important;
-  border-right: 3px solid var(--jb-pink-400);
+  background: rgba(58, 79, 216, 0.35) !important;
+  color: #fff !important;
+  border-right: 3px solid var(--jb-accent-soft);
 }
-.menu-group-btn.has-active-child i,
-.menu-group-btn.has-active-child span {
-  color: var(--jb-pink-300) !important;
-}
+.menu-group-btn.has-active-child i, .menu-group-btn.has-active-child span { color: #fff !important; }
 
 /* زیرمنو */
-.submenu-wrapper {
-  background: rgba(0, 0, 0, 0.28) !important;
-  border-radius: 12px;
-  margin: 4px 12px;
-}
-
-.submenu-item {
-  color: var(--jb-side-text-soft) !important;
-  font-weight: 600 !important;
-  font-size: 0.83rem !important;
-}
-.submenu-item i {
-  color: var(--jb-pink-300) !important;
-}
-.submenu-item span {
-  color: var(--jb-side-text-soft) !important;
-}
-
-.submenu-item:hover {
-  background: rgba(255, 77, 128, 0.22) !important;
-  color: #fff !important;
-}
-.submenu-item:hover i {
-  color: var(--jb-pink-400) !important;
-}
-.submenu-item:hover span {
-  color: #fff !important;
-}
-
+.submenu-wrapper { background: rgba(0, 0, 0, 0.28) !important; border-radius: 12px; margin: 4px 12px; }
+.submenu-item { color: var(--jb-side-text-soft) !important; font-weight: 600 !important; font-size: 0.83rem !important; }
+.submenu-item i, .submenu-item span { color: var(--jb-side-text-soft) !important; }
+.submenu-item:hover { background: rgba(58, 79, 216, 0.3) !important; color: #fff !important; }
+.submenu-item:hover i, .submenu-item:hover span { color: #fff !important; }
 .submenu-item.active {
-  background: linear-gradient(
-    135deg,
-    var(--jb-fuchsia),
-    var(--jb-pink-600)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-accent), var(--jb-navy-600)) !important;
   color: #fff !important;
   border-right: 3px solid #fff;
 }
-.submenu-item.active i {
-  color: #fff !important;
-}
-.submenu-item.active span {
-  color: #fff !important;
-}
+.submenu-item.active i, .submenu-item.active span { color: #fff !important; }
 
 /* دکمه موبایل سایدبار */
 .mobile-toggle-btn {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
-  box-shadow: 0 8px 22px rgba(214, 51, 132, 0.55) !important;
+  box-shadow: 0 8px 22px rgba(6, 1, 41, 0.55) !important;
   border-radius: 12px !important;
 }
-.mobile-toggle-btn:hover {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-600),
-    var(--jb-pink-800)
-  ) !important;
-}
+.mobile-toggle-btn:hover { background: linear-gradient(135deg, var(--jb-navy-900), var(--jb-accent-2)) !important; }
 
 /* =========================================================
    Navbar تولبار
@@ -816,37 +541,21 @@ a.nav-link:hover span {
   background: rgba(255, 255, 255, 0.95) !important;
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 2px dashed var(--jb-pink-400) !important;
-  box-shadow: 0 6px 22px rgba(214, 51, 132, 0.18) !important;
+  border-bottom: 2px dashed var(--jb-navy-400) !important;
+  box-shadow: 0 6px 22px rgba(6, 1, 41, 0.18) !important;
 }
-
-#mainNavbar .fw-bold,
-#mainNavbar span {
-  color: var(--jb-text) !important;
-}
-
-#mainNavbar .text-success {
-  color: var(--jb-fuchsia) !important;
-  font-weight: 900 !important;
-}
+#mainNavbar .fw-bold, #mainNavbar span { color: var(--jb-text) !important; }
+#mainNavbar .text-success { color: var(--jb-navy-800) !important; font-weight: 900 !important; }
 
 .AddCharge {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   color: #fff !important;
-  box-shadow: 0 6px 18px rgba(214, 51, 132, 0.45) !important;
+  box-shadow: 0 6px 18px rgba(6, 1, 41, 0.45) !important;
 }
 .AddCharge:hover {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-600),
-    var(--jb-pink-800)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-900), var(--jb-accent-2)) !important;
   transform: translateY(-2px);
-  box-shadow: 0 10px 25px rgba(214, 51, 132, 0.6) !important;
+  box-shadow: 0 10px 25px rgba(6, 1, 41, 0.6) !important;
 }
 
 /* =========================================================
@@ -854,66 +563,30 @@ a.nav-link:hover span {
    ========================================================= */
 .product-card {
   background: #fff !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 20px !important;
-  box-shadow: 0 12px 30px rgba(214, 51, 132, 0.15) !important;
+  box-shadow: 0 12px 30px rgba(6, 1, 41, 0.15) !important;
 }
 .product-card:hover {
-  box-shadow: 0 18px 40px rgba(214, 51, 132, 0.28) !important;
+  box-shadow: 0 18px 40px rgba(6, 1, 41, 0.28) !important;
   transform: translateY(-3px);
-  border-color: var(--jb-pink-400) !important;
+  border-color: var(--jb-navy-400) !important;
 }
-
-.product-name {
-  color: var(--jb-pink-800) !important;
-}
-.product-id {
-  color: var(--jb-text-muted) !important;
-}
-
-.product-image-wrapper img {
-  border: 2px solid var(--jb-pink-300) !important;
-  border-radius: 14px !important;
-}
-
+.product-name { color: var(--jb-navy-800) !important; }
+.product-id { color: var(--jb-text-muted) !important; }
+.product-image-wrapper img { border: 2px solid var(--jb-navy-300) !important; border-radius: 14px !important; }
 .product-images-count {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
-  box-shadow: 0 4px 12px rgba(214, 51, 132, 0.45) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
+  box-shadow: 0 4px 12px rgba(6, 1, 41, 0.45) !important;
 }
-
-.info-row > i {
-  color: var(--jb-fuchsia) !important;
-}
-.info-label {
-  color: var(--jb-text-soft) !important;
-}
-.info-value {
-  color: var(--jb-text) !important;
-}
-.price-value {
-  color: var(--jb-pink-700) !important;
-}
-
-.status-yes {
-  background: linear-gradient(135deg, #4ade80, #16a34a) !important;
-  color: #fff !important;
-}
-.status-no {
-  background: linear-gradient(135deg, #ffd88a, #ffb84d) !important;
-  color: #6e3a00 !important;
-}
-
-.discount-badge,
-.discount-badge-sm {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-400),
-    var(--jb-fuchsia)
-  ) !important;
+.info-row > i { color: var(--jb-accent) !important; }
+.info-label { color: var(--jb-text-soft) !important; }
+.info-value { color: var(--jb-text) !important; }
+.price-value { color: var(--jb-navy-800) !important; }
+.status-yes { background: linear-gradient(135deg, #4ade80, #16a34a) !important; color: #fff !important; }
+.status-no { background: linear-gradient(135deg, #ffd88a, #ffb84d) !important; color: #6e3a00 !important; }
+.discount-badge, .discount-badge-sm {
+  background: linear-gradient(135deg, var(--jb-navy-600), var(--jb-accent)) !important;
   color: #fff !important;
 }
 
@@ -921,13 +594,12 @@ a.nav-link:hover span {
    هدر صفحه لیست
    ========================================================= */
 .header-card .card-header {
-  border-bottom: 2px dashed var(--jb-pink-400) !important;
-  background: linear-gradient(135deg, #ffe0eb, #ffc2d6) !important;
+  border-bottom: 2px dashed var(--jb-navy-400) !important;
+  background: linear-gradient(135deg, #eef0f8, #d9dcee) !important;
 }
-
 .search-input:focus {
-  border-color: var(--jb-fuchsia) !important;
-  box-shadow: 0 0 0 4px rgba(214, 51, 132, 0.2) !important;
+  border-color: var(--jb-navy-800) !important;
+  box-shadow: 0 0 0 4px rgba(6, 1, 41, 0.2) !important;
 }
 
 /* =========================================================
@@ -935,35 +607,22 @@ a.nav-link:hover span {
    ========================================================= */
 .swal2-popup {
   border-radius: 24px !important;
-  border: 2px solid var(--jb-pink-300) !important;
+  border: 2px solid var(--jb-navy-300) !important;
   background: #fff !important;
-  box-shadow: 0 25px 60px rgba(214, 51, 132, 0.3) !important;
+  box-shadow: 0 25px 60px rgba(6, 1, 41, 0.3) !important;
   font-family: "Vazirmatn", sans-serif !important;
 }
-.swal2-title {
-  color: var(--jb-pink-800) !important;
-  font-weight: 900 !important;
-}
-.swal2-html-container {
-  color: var(--jb-text-soft) !important;
-}
+.swal2-title { color: var(--jb-navy-800) !important; font-weight: 900 !important; }
+.swal2-html-container { color: var(--jb-text-soft) !important; }
 .swal2-confirm {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
   border-radius: 12px !important;
   font-weight: 700 !important;
-  box-shadow: 0 6px 18px rgba(214, 51, 132, 0.4) !important;
+  box-shadow: 0 6px 18px rgba(6, 1, 41, 0.4) !important;
 }
 .swal2-cancel {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-200),
-    var(--jb-pink-300)
-  ) !important;
-  color: var(--jb-pink-900) !important;
+  background: linear-gradient(135deg, var(--jb-navy-200), var(--jb-navy-300)) !important;
+  color: var(--jb-navy-900) !important;
   border-radius: 12px !important;
   font-weight: 700 !important;
 }
@@ -974,43 +633,28 @@ a.nav-link:hover span {
 .Toastify__toast {
   border-radius: 14px !important;
   font-family: "Vazirmatn", sans-serif !important;
-  box-shadow: 0 12px 30px rgba(214, 51, 132, 0.3) !important;
+  box-shadow: 0 12px 30px rgba(6, 1, 41, 0.3) !important;
 }
-.Toastify__toast--success {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
-  color: #fff !important;
-}
-.Toastify__toast--error {
-  background: linear-gradient(135deg, #ff4d6d, #c9184a) !important;
-  color: #fff !important;
-}
+.Toastify__toast--success { background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important; color: #fff !important; }
+.Toastify__toast--error { background: linear-gradient(135deg, #ff4d6d, #c9184a) !important; color: #fff !important; }
 
 /* =========================================================
    Editor
    ========================================================= */
-.ck-editor__editable,
-.ck.ck-editor__main > .ck-editor__editable {
+.ck-editor__editable, .ck.ck-editor__main > .ck-editor__editable {
   background: #fff !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 0 0 12px 12px !important;
   color: var(--jb-text) !important;
   min-height: 220px;
 }
 .ck-editor__editable:focus {
-  border-color: var(--jb-fuchsia) !important;
-  box-shadow: 0 0 0 4px rgba(214, 51, 132, 0.18) !important;
+  border-color: var(--jb-navy-800) !important;
+  box-shadow: 0 0 0 4px rgba(6, 1, 41, 0.18) !important;
 }
 .ck.ck-toolbar {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-200),
-    var(--jb-pink-100)
-  ) !important;
-  border: 2px solid var(--jb-pink-200) !important;
+  background: linear-gradient(135deg, var(--jb-navy-200), var(--jb-navy-100)) !important;
+  border: 2px solid var(--jb-navy-200) !important;
   border-radius: 12px 12px 0 0 !important;
 }
 
@@ -1018,9 +662,9 @@ a.nav-link:hover span {
    VueFileAgent
    ========================================================= */
 .vue-file-agent .grid {
-  border: 2px dashed var(--jb-pink-400) !important;
+  border: 2px dashed var(--jb-navy-400) !important;
   border-radius: 14px !important;
-  background: var(--jb-pink-50) !important;
+  background: var(--jb-navy-50) !important;
 }
 
 /* =========================================================
@@ -1028,33 +672,22 @@ a.nav-link:hover span {
    ========================================================= */
 .dropdown-menu {
   background: #fff !important;
-  border: 2px solid var(--jb-pink-300) !important;
+  border: 2px solid var(--jb-navy-300) !important;
   border-radius: 16px !important;
-  box-shadow: 0 18px 40px rgba(214, 51, 132, 0.25) !important;
+  box-shadow: 0 18px 40px rgba(6, 1, 41, 0.25) !important;
 }
-.dropdown-item {
-  color: var(--jb-text-soft) !important;
-  border-radius: 10px !important;
-  margin: 2px 6px;
-  font-weight: 600;
-}
-.dropdown-item:hover {
-  background: var(--jb-pink-100) !important;
-  color: var(--jb-pink-800) !important;
-}
+.dropdown-item { color: var(--jb-text-soft) !important; border-radius: 10px !important; margin: 2px 6px; font-weight: 600; }
+.dropdown-item:hover { background: var(--jb-navy-100) !important; color: var(--jb-navy-800) !important; }
 
 /* =========================================================
    Spinner / Alert
    ========================================================= */
-.spinner-border.text-primary {
-  color: var(--jb-fuchsia) !important;
-}
-
+.spinner-border.text-primary { color: var(--jb-accent) !important; }
 .alert {
   border-radius: 16px !important;
-  border: 2px solid var(--jb-pink-300) !important;
-  background: var(--jb-pink-50) !important;
-  color: var(--jb-pink-800) !important;
+  border: 2px solid var(--jb-navy-300) !important;
+  background: var(--jb-navy-50) !important;
+  color: var(--jb-navy-800) !important;
   font-weight: 700;
 }
 
@@ -1063,35 +696,15 @@ a.nav-link:hover span {
    ========================================================= */
 @media (max-width: 991px) {
   .sidebar {
-    background: linear-gradient(
-      180deg,
-      var(--jb-side-bg-1) 0%,
-      var(--jb-side-bg-2) 50%,
-      var(--jb-side-bg-3) 100%
-    ) !important;
+    background: linear-gradient(180deg, var(--jb-side-bg-1) 0%, var(--jb-side-bg-2) 50%, var(--jb-side-bg-3) 100%) !important;
   }
-  .sidebar-open {
-    box-shadow: -8px 0 30px rgba(45, 20, 32, 0.6) !important;
-  }
+  .sidebar-open { box-shadow: -8px 0 30px rgba(6, 1, 41, 0.6) !important; }
 }
-
 @media (max-width: 767.98px) {
-  .card {
-    border-radius: 18px !important;
-  }
-  .page-title {
-    color: var(--jb-pink-800) !important;
-  }
-  .table thead th,
-  .table tbody td {
-    font-size: 0.8rem;
-    padding: 10px 8px !important;
-  }
+  .card { border-radius: 18px !important; }
+  .page-title { color: var(--jb-navy-800) !important; }
+  .table thead th, .table tbody td { font-size: 0.8rem; padding: 10px 8px !important; }
 }
 .newbg {
-  background: linear-gradient(
-    135deg,
-    var(--jb-pink-500),
-    var(--jb-fuchsia)
-  ) !important;
+  background: linear-gradient(135deg, var(--jb-navy-800), var(--jb-accent)) !important;
 }
